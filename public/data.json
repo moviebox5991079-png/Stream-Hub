@@ -363,7 +363,7 @@
       "matches": [
         {
           "matchId": "m-1795691499987",
-          "matchTitle": "New Zealand vs India, 2nd Test, Day 3||S=2026-11-29T03:00:00+05:00||E=15h",
+          "matchTitle": "South Africa vs Bangladesh 2nd ODI ||S=2026-12-4T16:30:00+05:00||E=10h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
@@ -388,7 +388,7 @@
           "matchId": "m-1795864761700",
           "matchTitle": "Australia vs England, 4th T20I||S=2026-11-29T13:15:00+05:00||E=15h",
           "thumbnail": "",
-          "isLive": true,
+          "isLive": false,
           "servers": [
             {
               "serverType": "url",
@@ -409,7 +409,7 @@
         },
         {
           "matchId": "m-1795868946121",
-          "matchTitle": "Pakistan vs Sri Lanka - Final ||S=2026-11-28T15:00:00+05:00||E=12h",
+          "matchTitle": " ILT20 : Sharjah Warriorz vs Desert Vipers, 18th Match ||S=2026-12-4T16:30:00+05:00||E=10h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
@@ -431,7 +431,7 @@
           ]
         }
       ],
-      "isLive": false
+      "isLive": true
     },
     {
       "categoryId": "Football-2",
@@ -1024,272 +1024,40 @@
       "isLive": true,
       "matches": [
         {
-          "matchId": "m-1796207342297",
-          "matchTitle": "Chelsea vs Crystal Palace ||S=2026-12-05T00:30:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "15254238731883",
-              "iframeUrl": "https://ok.ru/videoembed/15254238731883"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd5.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch4.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-65.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-02/che-cry"
-            }
-          ]
-        },
-        {
           "matchId": "m-1796207343914",
-          "matchTitle": "Hull vs Nottm Forest ||S=2026-12-03T00:30:00+05:00||E=3h",
+          "matchTitle": "Tottenham vs Fulham ||S=2026-12-04T01:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
             {
               "serverType": "url",
               "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd10.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch3.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-37.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-02/hul-nfo"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1796207344292",
-          "matchTitle": "Liverpool vs Sunderland ||S=2026-12-03T00:30:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "15254260751979",
-              "iframeUrl": "https://ok.ru/videoembed/15254260751979"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
               "iframeUrl": "https://sporrtsonline.top/channels/hd/hd1.php"
             },
             {
               "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/bra/br6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-38.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-02/liv-sun"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1796207344536",
-          "matchTitle": "Man City vs Leeds ||S=2026-12-03T00:30:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "15254285524587",
-              "iframeUrl": "https://ok.ru/videoembed/15254285524587"
-            },
-            {
-              "serverType": "url",
               "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
               "iframeUrl": "https://streamec.st/embed/ch1.php"
             },
             {
               "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven1.php"
+            },
+            {
+              "serverType": "url",
               "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-590.php"
+              "iframeUrl": "https://thedaddy.li/stream/stream-343.php"
             },
             {
               "serverType": "url",
               "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-02/mci-lee"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1796207344760",
-          "matchTitle": "Bournemouth vs Brighton ||S=2026-12-03T01:15:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-02/bou-bha"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch8.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-46.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1796207345263",
-          "matchTitle": "Aston Villa vs Everton ||S=2026-12-03T01:15:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "16983200374379",
-              "iframeUrl": "https://ok.ru/videoembed/16983200374379"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-60.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-02/avl-eve"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1796207347409",
-          "matchTitle": "Arsenal vs Brentford ||S=2026-12-03T01:15:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "16983242579563",
-              "iframeUrl": "https://ok.ru/videoembed/16983242579563"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd9.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch5.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
               "iframeUrl": "https://sporrtsonline.top/channels/bra/br2.php"
             },
             {
               "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-35.php"
-            },
-            {
-              "serverType": "url",
               "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-02/bre-ars"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1796207840974",
-          "matchTitle": "Man united vs Newcastle ||S=2026-12-03T01:15:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "16983247822443",
-              "iframeUrl": "https://ok.ru/videoembed/16983247822443"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd11.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch7.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-130.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/bra/br3.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 7 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-02/new-mun"
+              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-03/tot-ful"
             }
           ]
         }
@@ -1328,7 +1096,7 @@
       "categoryId": "football-6",
       "categoryName": "Spain Laliga",
       "categoryThumbnail": "laliag-2026 to 2027",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1796208087346",
@@ -1446,6 +1214,47 @@
           "thumbnail": "",
           "isLive": true,
           "servers": []
+        }
+      ]
+    },
+    {
+      "categoryId": "football-8",
+      "categoryName": "Italy Coppa Italia",
+      "categoryThumbnail": "italy-coppa italia",
+      "isLive": true,
+      "matches": [
+        {
+          "matchId": "m-1796323480260",
+          "matchTitle": "Juventus vs Sassuolo ||S=2026-12-04T01:00:00+05:00||E=5h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-854.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/sporttv1.php"
+            }
+          ]
         }
       ]
     }

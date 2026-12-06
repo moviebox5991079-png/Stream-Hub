@@ -976,28 +976,163 @@
           "matchTitle": "Genoa vs Torino||S=2026-12-06T16:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "15254238731883",
+              "iframeUrl": "https://ok.ru/videoembed/15254238731883",
+              "pickedFrom": "0-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch9.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-877.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/seriea/2026-12-06/gen-tor"
+            }
+          ]
         },
         {
           "matchId": "m-1796547768209",
           "matchTitle": "Lazio vs Atalanta||S=2026-12-06T19:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/sporttv4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch9.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-877.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/seriea/2026-12-06/laz-ata"
+            }
+          ]
         },
         {
           "matchId": "m-1796547768210",
           "matchTitle": "Juventus vs Udinese||S=2026-12-06T22:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "15254285524587",
+              "iframeUrl": "https://ok.ru/videoembed/15254285524587",
+              "pickedFrom": "0-2"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd8.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/sporttv3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-871.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch9.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/seriea/2026-12-06/juv-udi"
+            }
+          ]
         },
         {
           "matchId": "m-1796547768211",
           "matchTitle": "Milan vs Parma||S=2026-12-07T00:45:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "16983200374379",
+              "iframeUrl": "https://ok.ru/videoembed/16983200374379",
+              "pickedFrom": "0-3"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd5.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/sporttv3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-32.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch9.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 8 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/seriea/2026-12-06/mil-par"
+            }
+          ]
         }
       ]
     },
@@ -1012,21 +1147,106 @@
           "matchTitle": "Everton vs Fulham||S=2026-12-06T19:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd11.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br5.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-06/eve-ful"
+            }
+          ]
         },
         {
           "matchId": "m-1796547724638",
           "matchTitle": "Newcastle vs Sunderland||S=2026-12-06T19:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-06/new-sun"
+            }
+          ]
         },
         {
           "matchId": "m-1796547724639",
           "matchTitle": "Tottenham vs Arsenal||S=2026-12-06T21:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "17135767461483",
+              "iframeUrl": "https://ok.ru/videoembed/17135767461483",
+              "pickedFrom": "4-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-343.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-06/tot-ars"
+            }
+          ]
         }
       ]
     },
@@ -1041,21 +1261,64 @@
           "matchTitle": "Troyes vs Lyon||S=2026-12-06T19:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/ligue1/2026-12-06/try-lyon"
+            }
+          ]
         },
         {
           "matchId": "m-1796547830765",
           "matchTitle": "Rennes vs Brest||S=2026-12-06T21:15:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/ligue1/2026-12-06/ren-bre"
+            }
+          ]
         },
         {
           "matchId": "m-1796547830766",
           "matchTitle": "Marseille vs Nice||S=2026-12-07T00:45:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/ligue1/2026-12-06/olm-nice"
+            }
+          ]
         }
       ]
     },
@@ -1070,28 +1333,181 @@
           "matchTitle": "Osasuna vs Elche||S=2026-12-06T18:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch14.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/laliga/2026-12-06/osa-elc"
+            }
+          ]
         },
         {
           "matchId": "m-1796547743202",
           "matchTitle": "Athletic Club vs Real Madrid||S=2026-12-06T20:15:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "15255022345835",
+              "iframeUrl": "https://ok.ru/videoembed/15255022345835",
+              "pickedFrom": "3-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-84.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 8 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch14.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 9 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/laliga/2026-12-06/ath-rma"
+            }
+          ]
         },
         {
           "matchId": "m-1796547743203",
           "matchTitle": "Getafe vs Valencia||S=2026-12-06T22:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch14.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/laliga/2026-12-06/get-val"
+            }
+          ]
         },
         {
           "matchId": "m-1796547743204",
           "matchTitle": "Atlético Madrid vs Real Betis||S=2026-12-07T01:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "15255038074475",
+              "iframeUrl": "https://ok.ru/videoembed/15255038074475",
+              "pickedFrom": "3-1"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-84.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch14.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 8 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/laliga/2026-12-06/atm-bet"
+            }
+          ]
         }
       ]
     },
@@ -1106,14 +1522,53 @@
           "matchTitle": "Schalke 04 vs Dortmund||S=2026-12-06T19:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch8.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/bundesliga/2026-12-06/s04-dor"
+            }
+          ]
         },
         {
           "matchId": "m-1796547806806",
           "matchTitle": "Elversberg vs VfB Stuttgart||S=2026-12-06T21:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "14204232736303",
+              "iframeUrl": "https://ok.ru/videoembed/14204232736303",
+              "pickedFrom": "5-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/bundesliga/2026-12-06/elv-vfb"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-427.php"
+            }
+          ]
         }
       ]
     },

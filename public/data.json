@@ -363,39 +363,32 @@
       "matches": [
         {
           "matchId": "m-1795691499987",
-          "matchTitle": "South Africa vs Bangladesh, 3rd ODI||S=2026-12-07T16:30:00+05:00||E=10h",
+          "matchTitle": "Dubai Capitals vs Sharjah Warriorz||S=2026-12-08T19:30:00+05:00||E=8h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
             {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "15254299352683",
-              "iframeUrl": "https://ok.ru/videoembed/15254299352683",
-              "pickedFrom": "1-0"
-            },
-            {
               "serverType": "url",
-              "serverName": "Server 2 (HD)",
+              "serverName": "Server 1 (HD)",
               "iframeUrl": "https://asiria.is/willowcricket.php"
             },
             {
               "serverType": "url",
-              "serverName": "Server 3 (HD)",
+              "serverName": "Server 2 (HD)",
               "iframeUrl": "https://taifood-blog.asia/embed/247-willow"
             },
             {
               "serverType": "url",
-              "serverName": "Server 4 (HD)",
+              "serverName": "Server 3 (HD)",
               "iframeUrl": "https://strmfree.pk/embed/cricket/willow"
             }
           ]
         },
         {
           "matchId": "m-1795864761700",
-          "matchTitle": "Gulf Giants vs MI Emirates, 22nd Match||S=2026-12-07T19:30:00+05:00||E=10h",
+          "matchTitle": "----",
           "thumbnail": "",
-          "isLive": true,
+          "isLive": false,
           "servers": [
             {
               "serverType": "url",
@@ -976,7 +969,7 @@
       "categoryId": "football-3",
       "categoryName": "Italy-Serie A",
       "categoryThumbnail": "SerieA",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1796639004069",
@@ -1216,7 +1209,7 @@
       "categoryId": "football-6",
       "categoryName": "Spain Laliga",
       "categoryThumbnail": "laliag-2026 to 2027",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1796638900688",
@@ -1355,6 +1348,359 @@
               "serverType": "url",
               "serverName": "Server 5 (HD)",
               "iframeUrl": "https://sporrtsonline.top/channels/pt/sporttv1.php"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "cat-1796727646911",
+      "categoryName": "UEFA Champions League",
+      "categoryThumbnail": "uefc champion league",
+      "isLive": true,
+      "matches": [
+        {
+          "matchId": "m-1796727691191",
+          "matchTitle": "Viking vs Feyenoord||S=2026-12-08T22:45:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd11.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br5.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch1.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1796727691192",
+          "matchTitle": "Villarreal vs Sabah FK||S=2026-12-08T22:45:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd10.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd9.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch10.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1796727691193",
+          "matchTitle": "AEK Athens vs Galatasaray||S=2026-12-09T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd11.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch8.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/aek-gal"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1796727691194",
+          "matchTitle": "Aston Villa vs PSG||S=2026-12-09T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "17135767461483",
+              "iframeUrl": "https://ok.ru/videoembed/17135767461483",
+              "pickedFrom": "4-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd5.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-31.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch5.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 8 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/avl-psg"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1796727691195",
+          "matchTitle": "Barcelona vs Man City||S=2026-12-09T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "15273713933931",
+              "iframeUrl": "https://ok.ru/videoembed/15273713933931",
+              "pickedFrom": "4-1"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-874.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch10.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 8 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 9 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/bar-mci"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1796727691196",
+          "matchTitle": "Bayern München vs Slavia Prague||S=2026-12-09T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "15273722257003",
+              "iframeUrl": "https://ok.ru/videoembed/15273722257003",
+              "pickedFrom": "4-2"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd10.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-34.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/bay-slp"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1796727691197",
+          "matchTitle": "Man United vs RB Leipzig||S=2026-12-09T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "15273739624043",
+              "iframeUrl": "https://ok.ru/videoembed/15273739624043",
+              "pickedFrom": "4-3"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br5.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-32.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch9.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/mun-rbl"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1796727691198",
+          "matchTitle": "Roma vs Sporting CP||S=2026-12-09T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd9.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd8.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/pt/sporttv5.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch7.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1796727691199",
+          "matchTitle": "Napoli vs Club Brugge||S=2026-12-09T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sporrtsonline.top/channels/bra/br4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch6.php"
             }
           ]
         }

@@ -363,7 +363,7 @@
       "matches": [
         {
           "matchId": "m-1795691499987",
-          "matchTitle": "Dubai Capitals vs Gulf Giants, 25th Match||S=2026-12-10T19:30:00+05:00||E=8h",
+          "matchTitle": "Sharjah Warriorz vs MI Emirates||S=2026-12-11T19:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
@@ -377,17 +377,17 @@
             {
               "serverType": "url",
               "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://asiria.is/willowcricket2.php"
+              "iframeUrl": "https://asiria.is/willowcricket.php"
             },
             {
               "serverType": "url",
               "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/247-willow-2"
+              "iframeUrl": "https://taifood-blog.asia/embed/247-willow"
             },
             {
               "serverType": "url",
               "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-598.php"
+              "iframeUrl": "https://strmfree.pk/embed/cricket/willow"
             }
           ]
         },
@@ -395,7 +395,7 @@
           "matchId": "m-1795864761700",
           "matchTitle": "South Africa vs Bangladesh, 1st T20I||S=2026-12-10T21:00:00+05:00||E=8h",
           "thumbnail": "",
-          "isLive": true,
+          "isLive": false,
           "servers": [
             {
               "serverType": "okru",
@@ -448,7 +448,7 @@
           "matchId": "m-1796824645540",
           "matchTitle": "Australia vs New Zealand, 1st Test, Day 3||S=2026-12-11T07:20:00+05:00||E=10h",
           "thumbnail": "",
-          "isLive": true,
+          "isLive": false,
           "servers": [
             {
               "serverType": "url",
@@ -469,7 +469,7 @@
       "categoryId": "Football-2",
       "categoryName": "UEFA Europe League",
       "categoryThumbnail": "UEFA_Europe_League",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1796920496561",
@@ -710,53 +710,14 @@
       "categoryId": "football-3",
       "categoryName": "Italy-Serie A",
       "categoryThumbnail": "SerieA",
-      "isLive": false,
+      "isLive": true,
       "matches": [
         {
-          "matchId": "m-1796639004069",
-          "matchTitle": "Venezia vs Sassuolo||S=2026-12-07T22:30:00+05:00||E=3h",
+          "matchId": "m-1796997221948",
+          "matchTitle": "Udinese vs Frosinone||S=2026-12-12T00:45:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd7.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/pt/sporttv2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch9.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1796639004070",
-          "matchTitle": "Fiorentina vs Cagliari||S=2026-12-08T00:45:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd8.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/pt/sporttv2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch9.php"
-            }
-          ]
+          "servers": []
         }
       ]
     },
@@ -878,71 +839,14 @@
       "categoryId": "footbll-5",
       "categoryName": "France Ligue 1",
       "categoryThumbnail": "franceLeague1",
-      "isLive": false,
+      "isLive": true,
       "matches": [
         {
-          "matchId": "m-1796547830764",
-          "matchTitle": "Troyes vs Lyon||S=2026-12-06T19:00:00+05:00||E=3h",
+          "matchId": "m-1796997285602",
+          "matchTitle": "Auxerre vs Toulouse||S=2026-12-12T00:45:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd4.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch7.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/ligue1/2026-12-06/try-lyon"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1796547830765",
-          "matchTitle": "Rennes vs Brest||S=2026-12-06T21:15:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch7.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/ligue1/2026-12-06/ren-bre"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1796547830766",
-          "matchTitle": "Marseille vs Nice||S=2026-12-07T00:45:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd4.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch7.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/ligue1/2026-12-06/olm-nice"
-            }
-          ]
+          "servers": []
         }
       ]
     },
@@ -950,45 +854,14 @@
       "categoryId": "football-6",
       "categoryName": "Spain Laliga",
       "categoryThumbnail": "laliag-2026 to 2027",
-      "isLive": false,
+      "isLive": true,
       "matches": [
         {
-          "matchId": "m-1796638900688",
-          "matchTitle": "Sevilla vs Málaga||S=2026-12-08T01:00:00+05:00||E=3h",
+          "matchId": "m-1796997186083",
+          "matchTitle": "Elche vs Sevilla||S=2026-12-12T01:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven1.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd9.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch14.php"
-            }
-          ]
+          "servers": []
         }
       ]
     },
@@ -996,60 +869,14 @@
       "categoryId": "football-7",
       "categoryName": "Germany Bundesliga",
       "categoryThumbnail": "germany_bundesliga",
-      "isLive": false,
+      "isLive": true,
       "matches": [
         {
-          "matchId": "m-1796547806805",
-          "matchTitle": "Schalke 04 vs Dortmund||S=2026-12-06T19:30:00+05:00||E=3h",
+          "matchId": "m-1796997254146",
+          "matchTitle": "Hamburger SV vs Schalke 04||S=2026-12-12T00:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd3.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/pt/eleven3.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch8.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/bundesliga/2026-12-06/s04-dor"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1796547806806",
-          "matchTitle": "Elversberg vs VfB Stuttgart||S=2026-12-06T21:30:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "14204232736303",
-              "iframeUrl": "https://ok.ru/videoembed/14204232736303",
-              "pickedFrom": "5-0"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/bundesliga/2026-12-06/elv-vfb"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-427.php"
-            }
-          ]
+          "servers": []
         }
       ]
     },

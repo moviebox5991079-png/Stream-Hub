@@ -470,73 +470,14 @@
           "servers": []
         },
         {
-          "matchId": "m-1797069779206",
-          "matchTitle": "India vs Sri Lanka, 1st ODI||S=2026-12-13T13:30:00+05:00||E=9h",
+          "matchId": "m-1797253750794",
+          "matchTitle": "Abu Dhabi Knight Riders vs Dubai Capitals||S=2026-12-14T19:30:00+05:00||E=7h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
             {
               "serverType": "okru",
               "serverName": "Server 1 (HD*)",
-              "videoId": "15254299352683",
-              "iframeUrl": "https://ok.ru/videoembed/15254299352683",
-              "pickedFrom": "1-0"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797158885516",
-          "matchTitle": "South Africa vs Bangladesh, 3rd T20I||S=2026-12-13T21:00:00+05:00||E=7h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD*)",
-              "videoId": "15254308986475",
-              "iframeUrl": "https://ok.ru/videoembed/15254308986475",
-              "pickedFrom": "1-1"
-            },
-            {
-              "serverType": "okru",
-              "serverName": "Server 2 (HD**)",
-              "videoId": "15254299352683",
-              "iframeUrl": "https://ok.ru/videoembed/15254299352683",
-              "pickedFrom": "1-0"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797164885794",
-          "matchTitle": "Dubai Capitals vs MI Emirates, 28th Match||S=2026-12-13T15:00:00+05:00||E=6h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD*)",
-              "videoId": "15254308986475",
-              "iframeUrl": "https://ok.ru/videoembed/15254308986475",
-              "pickedFrom": "1-1"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797164885795",
-          "matchTitle": "Desert Vipers vs Gulf Giants, 29th Match||S=2026-12-13T19:30:00+05:00||E=6h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD*)",
-              "videoId": "15254308986475",
-              "iframeUrl": "https://ok.ru/videoembed/15254308986475",
-              "pickedFrom": "1-1"
-            },
-            {
-              "serverType": "okru",
-              "serverName": "Server 2 (HD**)",
               "videoId": "15254299352683",
               "iframeUrl": "https://ok.ru/videoembed/15254299352683",
               "pickedFrom": "1-0"
@@ -794,8 +735,8 @@
       "isLive": true,
       "matches": [
         {
-          "matchId": "m-1797158653832",
-          "matchTitle": "Lazio vs Roma||S=2026-12-13T16:30:00+05:00||E=3h",
+          "matchId": "m-1797253875802",
+          "matchTitle": "Atalanta vs Genoa||S=2026-12-14T22:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
@@ -807,7 +748,32 @@
             {
               "serverType": "url",
               "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd3.php"
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch9.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1797253875803",
+          "matchTitle": "Juventus vs Monza||S=2026-12-15T00:45:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD*)",
+              "videoId": "15254238731883",
+              "iframeUrl": "https://ok.ru/videoembed/15254238731883",
+              "pickedFrom": "0-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd8.php"
             },
             {
               "serverType": "url",
@@ -817,66 +783,22 @@
             {
               "serverType": "url",
               "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/bra/br2.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797158653833",
-          "matchTitle": "Inter vs Torino||S=2026-12-13T19:00:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd7.php"
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br4.php"
             },
             {
               "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv3.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797158653834",
-          "matchTitle": "Parma vs Fiorentina||S=2026-12-13T22:00:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd8.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797158653835",
-          "matchTitle": "Napoli vs Milan||S=2026-12-14T00:45:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd5.php"
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://thedaddy.li/stream/stream-461.php"
             },
             {
               "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd7.php"
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch9.php"
             },
             {
               "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv4.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/bra/br2.php"
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/seriea/2026-12-14/juv-mon"
             }
           ]
         }
@@ -889,115 +811,17 @@
       "isLive": true,
       "matches": [
         {
-          "matchId": "m-1797158597301",
-          "matchTitle": "Arsenal vs Bournemouth||S=2026-12-13T19:00:00+05:00||E=3h",
+          "matchId": "m-1797253825659",
+          "matchTitle": "Hull vs Tottenham||S=2026-12-15T01:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
             {
               "serverType": "okru",
               "serverName": "Server 1 (HD*)",
-              "videoId": "14204232736303",
-              "iframeUrl": "https://ok.ru/videoembed/14204232736303",
-              "pickedFrom": "5-0"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd1.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven1.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/bra/br4.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-38.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-13/ars-bou"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797158597302",
-          "matchTitle": "Brighton vs Everton||S=2026-12-13T19:00:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "15273713933931",
-              "iframeUrl": "https://ok.ru/videoembed/15273713933931",
-              "pickedFrom": "4-1"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd11.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/bra/br2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-130.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-13/bha-eve"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797158597303",
-          "matchTitle": "Sunderland vs Nottm Forest||S=2026-12-13T19:00:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd10.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/bra/br6.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797158597304",
-          "matchTitle": "Coventry vs Aston Villa||S=2026-12-13T21:30:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "15273722257003",
-              "iframeUrl": "https://ok.ru/videoembed/15273722257003",
-              "pickedFrom": "4-2"
+              "videoId": "17135767461483",
+              "iframeUrl": "https://ok.ru/videoembed/17135767461483",
+              "pickedFrom": "4-0"
             },
             {
               "serverType": "url",
@@ -1022,47 +846,12 @@
             {
               "serverType": "url",
               "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-13/cov-avl"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797158597305",
-          "matchTitle": "Crystal Palace vs Man United||S=2026-12-14T00:00:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "15273739624043",
-              "iframeUrl": "https://ok.ru/videoembed/15273739624043",
-              "pickedFrom": "4-3"
+              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-14/hul-tot"
             },
             {
               "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd10.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven1.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/bra/br3.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-31.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-13/cry-mun"
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch1.php"
             }
           ]
         }
@@ -1072,7 +861,7 @@
       "categoryId": "footbll-5",
       "categoryName": "France Ligue 1",
       "categoryThumbnail": "franceLeague1",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797158703243",
@@ -1127,87 +916,8 @@
       "isLive": true,
       "matches": [
         {
-          "matchId": "m-1797158629672",
-          "matchTitle": "Atlético Madrid vs Valencia||S=2026-12-13T18:00:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven3.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch14.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797158629673",
-          "matchTitle": "Deportivo A Coruña vs Athletic Club||S=2026-12-13T20:15:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven3.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch14.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797158629674",
-          "matchTitle": "Real Sociedad vs Getafe||S=2026-12-13T22:30:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven3.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797158629675",
-          "matchTitle": "Real Madrid vs Osasuna||S=2026-12-14T01:00:00+05:00||E=3h",
+          "matchId": "m-1797253849873",
+          "matchTitle": "Espanyol vs Celta Vigo||S=2026-12-15T01:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
@@ -1236,17 +946,22 @@
             {
               "serverType": "url",
               "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/bra/br4.php"
+              "iframeUrl": "https://thedaddy.li/stream/stream-538.php"
             },
             {
               "serverType": "url",
               "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-451.php"
+              "iframeUrl": "https://taifood-blog.asia/embed/laliga/2026-12-14/esp-cel"
             },
             {
               "serverType": "url",
               "serverName": "Server 7 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/laliga/2026-12-13/rma-osa"
+              "iframeUrl": "https://streamec.st/embed/ch14.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 8 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch6.php"
             }
           ]
         }
@@ -1256,7 +971,7 @@
       "categoryId": "football-7",
       "categoryName": "Germany Bundesliga",
       "categoryThumbnail": "germany_bundesliga",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797158681539",

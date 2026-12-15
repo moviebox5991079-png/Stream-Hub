@@ -51,7 +51,8 @@
     "uefa_nation_league": "https://m.itsnicethat.com/original_images/59c8d8927fa44c9e4d00e2a7.jpg",
     "server error": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvbTU9iRINM4zRbSioctAhyg1N1sdO3zpAAt2G_cGTgg&s=10",
     "ads_1": "https://pomf2.lain.la/f/s98nhz0o.png",
-    "ads_2": "https://pomf2.lain.la/f/1t2vgf0u.png"
+    "ads_2": "https://pomf2.lain.la/f/1t2vgf0u.png",
+    "spain copa del ray": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrGBT8d2ncIHYKDTltVvUkGGZjNcD1iiPsgFtGR8cIjw&s=10"
   },
   "streams": [
     {
@@ -739,7 +740,7 @@
       "categoryId": "football-3",
       "categoryName": "Italy-Serie A",
       "categoryThumbnail": "SerieA",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797253875802",
@@ -815,7 +816,7 @@
       "categoryId": "football-4",
       "categoryName": "England Premier League",
       "categoryThumbnail": "epl3",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797253825659",
@@ -920,7 +921,7 @@
       "categoryId": "football-6",
       "categoryName": "Spain Laliga",
       "categoryThumbnail": "laliag-2026 to 2027",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797253849873",
@@ -1030,45 +1031,40 @@
       "categoryId": "football-8",
       "categoryName": "Italy Coppa Italia",
       "categoryThumbnail": "italy-coppa italia",
-      "isLive": false,
+      "isLive": true,
       "matches": [
         {
-          "matchId": "m-1796323480260",
-          "matchTitle": "Juventus vs Sassuolo ||S=2026-12-04T01:00:00+05:00||E=5h",
+          "matchId": "m-1797351066289",
+          "matchTitle": "Bologna vs Palermo||S=2026-12-16T01:00:00+05:00||E=4h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
             {
               "serverType": "url",
               "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd2.php"
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd5.php"
             },
             {
               "serverType": "url",
               "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch2.php"
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd7.php"
             },
             {
               "serverType": "url",
               "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/hd/hd7.php"
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv2.php"
             },
             {
               "serverType": "url",
               "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://thedaddy.li/stream/stream-854.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://sporrtsonline.top/channels/pt/sporttv1.php"
+              "iframeUrl": "https://streamec.st/embed/ch9.php"
             }
           ]
         }
       ]
     },
     {
-      "categoryId": "cat-1796727646911",
+      "categoryId": "football-9",
       "categoryName": "UEFA Champions League",
       "categoryThumbnail": "uefc champion league",
       "isLive": false,
@@ -1392,6 +1388,199 @@
               "serverType": "url",
               "serverName": "Server 4 (HD)",
               "iframeUrl": "https://taifood-blog.asia/embed/ucl/2026-12-09/vfb-lill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "football-10",
+      "categoryName": "England EFL Cup",
+      "categoryThumbnail": "EFL CUP",
+      "isLive": true,
+      "matches": [
+        {
+          "matchId": "m-1797349839711",
+          "matchTitle": "Man City vs Bradford||S=2026-12-16T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (OK.ru)",
+              "videoId": "17135767461483",
+              "iframeUrl": "https://ok.ru/videoembed/17135767461483",
+              "pickedFrom": "4-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://dlstreams.pk/stream/stream-35.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/carabao-cup/2026-12-15/mci-bra"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch1.php"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "football 11",
+      "categoryName": "Copa del Rey",
+      "categoryThumbnail": "",
+      "isLive": true,
+      "matches": [
+        {
+          "matchId": "m-1797350371543",
+          "matchTitle": "CE Europa vs Málaga||S=2026-12-15T23:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd11.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch3.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1797350371544",
+          "matchTitle": "Zamora vs Real Betis||S=2026-12-15T23:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd10.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch2.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1797350371545",
+          "matchTitle": "Antequera vs Villarreal||S=2026-12-16T01:00:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd9.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch6.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1797350371546",
+          "matchTitle": "Cartagena vs Sevilla||S=2026-12-16T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd8.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch4.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1797350371547",
+          "matchTitle": "Real Zaragoza vs Barcelona||S=2026-12-16T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "15255022345835",
+              "iframeUrl": "https://ok.ru/videoembed/15255022345835",
+              "pickedFrom": "3-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://dlstreams.pk/stream/stream-533.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/copa-del-rey/2026-12-15/zar-bar"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch5.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 8 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch14.php"
             }
           ]
         }

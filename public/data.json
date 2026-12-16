@@ -52,7 +52,8 @@
     "server error": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvbTU9iRINM4zRbSioctAhyg1N1sdO3zpAAt2G_cGTgg&s=10",
     "ads_1": "https://pomf2.lain.la/f/s98nhz0o.png",
     "ads_2": "https://pomf2.lain.la/f/1t2vgf0u.png",
-    "spain copa del ray": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrGBT8d2ncIHYKDTltVvUkGGZjNcD1iiPsgFtGR8cIjw&s=10"
+    "spain copa del ray": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrGBT8d2ncIHYKDTltVvUkGGZjNcD1iiPsgFtGR8cIjw&s=10",
+    "psg final": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPiMnw0qovU6soLM6q8KYf7wjjENbUr44sy7y6rqyXYg&s=10"
   },
   "streams": [
     {
@@ -1054,7 +1055,7 @@
       "categoryId": "football-8",
       "categoryName": "Italy Coppa Italia",
       "categoryThumbnail": "italy-coppa italia",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797351066289",
@@ -1420,7 +1421,7 @@
       "categoryId": "football-10",
       "categoryName": "England EFL Cup",
       "categoryThumbnail": "EFL CUP",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797349839711",
@@ -1473,7 +1474,7 @@
       "categoryId": "football 11",
       "categoryName": "Copa del Rey",
       "categoryThumbnail": "",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797350371543",
@@ -1604,6 +1605,37 @@
               "serverType": "url",
               "serverName": "Server 8 (HD)",
               "iframeUrl": "https://streamec.st/embed/ch14.php"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "football",
+      "categoryName": "PSG vs Mamelodi",
+      "categoryThumbnail": "",
+      "isLive": true,
+      "matches": [
+        {
+          "matchId": "m-1797441216360",
+          "matchTitle": "PSG vs Mamelodi ||S=2026-12-16T22:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br1.php"
             }
           ]
         }

@@ -779,7 +779,7 @@
       "categoryId": "football-3",
       "categoryName": "Italy-Serie A",
       "categoryThumbnail": "SerieA",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797442732226",
@@ -1399,52 +1399,17 @@
       "isLive": true,
       "matches": [
         {
-          "matchId": "m-1797441348381",
-          "matchTitle": "Crystal Palace vs Sunderland||S=2026-12-17T00:30:00+05:00||E=4h",
+          "matchId": "m-1797531775325",
+          "matchTitle": "Fleetwood vs Everton||S=2026-12-17T01:00:00+05:00||E=4h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
             {
               "serverType": "okru",
-              "serverName": "Server 1 (HD*)",
+              "serverName": "Server 1 (HD)",
               "videoId": "17135767461483",
               "iframeUrl": "https://ok.ru/videoembed/17135767461483",
               "pickedFrom": "4-0"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd5.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch1.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://dlstreams.pk/stream/stream-36.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/carabao-cup/2026-12-16/cry-sun"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797441348382",
-          "matchTitle": "Liverpool vs Bournemouth||S=2026-12-17T01:00:00+05:00||E=4h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD*)",
-              "videoId": "15273713933931",
-              "iframeUrl": "https://ok.ru/videoembed/15273713933931",
-              "pickedFrom": "4-1"
             },
             {
               "serverType": "url",
@@ -1454,7 +1419,106 @@
             {
               "serverType": "url",
               "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd3.php"
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://dlstreams.pk/stream/stream-38.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/carabao-cup/2026-12-17/fle-eve"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "football 11",
+      "categoryName": "Copa del Rey",
+      "categoryThumbnail": "spain copa del ray",
+      "isLive": true,
+      "matches": [
+        {
+          "matchId": "m-1797441649927",
+          "matchTitle": "Cádiz vs Sporting Gijón||S=2026-12-17T23:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch2.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1797441649928",
+          "matchTitle": "FC Andorra vs Tenerife||S=2026-12-17T23:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch3.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1797531020779",
+          "matchTitle": "Granada vs Athletic Club||S=2026-12-18T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD*)",
+              "videoId": "15255022345835",
+              "iframeUrl": "https://ok.ru/videoembed/15255022345835",
+              "pickedFrom": "3-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/copa-del-rey/2026-12-17/gra-ath"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch4.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1797531020780",
+          "matchTitle": "Real Avila vs Real Madrid||S=2026-12-18T01:00:00+05:00||E=4h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD*)",
+              "videoId": "15255038074475",
+              "iframeUrl": "https://ok.ru/videoembed/15255038074475",
+              "pickedFrom": "3-1"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd8.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
             },
             {
               "serverType": "url",
@@ -1469,153 +1533,22 @@
             {
               "serverType": "url",
               "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://dlstreams.pk/stream/stream-35.php"
+              "iframeUrl": "https://dlstreams.pk/stream/stream-437.php"
             },
             {
               "serverType": "url",
               "serverName": "Server 7 (HD)",
-              "iframeUrl": "https://taifood-blog.asia/embed/carabao-cup/2026-12-16/liv-bou"
+              "iframeUrl": "https://streamec.st/embed/ch5.php"
             },
             {
               "serverType": "url",
               "serverName": "Server 8 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch2.php"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "categoryId": "football 11",
-      "categoryName": "Copa del Rey",
-      "categoryThumbnail": "spain copa del ray",
-      "isLive": true,
-      "matches": [
-        {
-          "matchId": "m-1797441649927",
-          "matchTitle": "Castellón vs Albacete||S=2026-12-16T23:00:00+05:00||E=4h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd10.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797441649928",
-          "matchTitle": "Girona vs Deportivo Alavés||S=2026-12-16T23:00:00+05:00||E=4h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd9.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797441649929",
-          "matchTitle": "Reus vs Real Sociedad||S=2026-12-16T23:00:00+05:00||E=4h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch3.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797441649930",
-          "matchTitle": "Arosa SC vs Atlético Madrid||S=2026-12-17T01:00:00+05:00||E=4h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD*)",
-              "videoId": "15255022345835",
-              "iframeUrl": "https://ok.ru/videoembed/15255022345835",
-              "pickedFrom": "3-0"
+              "iframeUrl": "https://streamec.st/embed/ch14.php"
             },
             {
               "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/bra/br6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://dlstreams.pk/stream/stream-451.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch8.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797441649931",
-          "matchTitle": "CD Mirandés vs Deportivo A Coruña||S=2026-12-17T01:00:00+05:00||E=4h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd10.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch10.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797441649932",
-          "matchTitle": "Rayo Majadahonda vs Osasuna||S=2026-12-17T01:00:00+05:00||E=4h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd9.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch6.php"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797441649933",
-          "matchTitle": "Sant Andreu vs Valencia||S=2026-12-17T01:00:00+05:00||E=4h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd8.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://streamec.st/embed/ch7.php"
+              "serverName": "Server 9 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/copa-del-rey/2026-12-17/avi-rma"
             }
           ]
         }
@@ -1625,7 +1558,7 @@
       "categoryId": "football",
       "categoryName": "PSG vs Mamelodi",
       "categoryThumbnail": "psg final",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797441216360",

@@ -1511,13 +1511,6 @@
               "pickedFrom": "3-1"
             },
             {
-              "serverType": "okru",
-              "serverName": "Best Server (HD**(",
-              "videoId": "15255208599147",
-              "iframeUrl": "https://ok.ru/videoembed/15255208599147",
-              "pickedFrom": "3-3"
-            },
-            {
               "serverType": "url",
               "serverName": "Server 2 (HD)",
               "iframeUrl": "https://sportsonliinne.click/channels/hd/hd8.php"

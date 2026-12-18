@@ -473,7 +473,7 @@
         },
         {
           "matchId": "m-1797253750794",
-          "matchTitle": "Australia vs New Zealand, 2nd Test, Day 1||S=2026-12-17T05:30:00+05:00||E=9h",
+          "matchTitle": "Australia vs New Zealand||S=2026-12-18T05:30:00+05:00||E=10h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
@@ -488,7 +488,7 @@
         },
         {
           "matchId": "m-1797402006234",
-          "matchTitle": "South Africa vs England, 1st Test, Day 1||S=2026-12-17T13:00:00+05:00||E=9h",
+          "matchTitle": "South Africa vs England, 1st Test, Day 2||S=2026-12-18T13:00:00+05:00||E=10h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
@@ -502,8 +502,8 @@
           ]
         },
         {
-          "matchId": "m-1797402050826",
-          "matchTitle": "Hobart Hurricanes vs Brisbane Heat, 4th Match||S=2026-12-17T13:15:00+05:00||E=7h",
+          "matchId": "m-1797572681510",
+          "matchTitle": "Melbourne Stars vs Adelaide Strikers, 5th Match||S=2026-12-18T13:15:00+05:00||E=7h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
@@ -517,8 +517,8 @@
           ]
         },
         {
-          "matchId": "m-1797484415247",
-          "matchTitle": "MI Emirates vs Dubai Capitals||S=2026-12-17T19:30:00+05:00||E=7h",
+          "matchId": "m-1797572696025",
+          "matchTitle": "Gulf Giants vs Dubai Capitals||S=2026-12-18T19:30:00+05:00||E=7h",
           "thumbnail": "",
           "isLive": true,
           "servers": [

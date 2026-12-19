@@ -771,21 +771,91 @@
           "matchTitle": "Sassuolo vs Parma||S=2026-12-19T19:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch9.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662258645",
           "matchTitle": "Milan vs Como||S=2026-12-19T22:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch9.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662258646",
           "matchTitle": "Roma vs Juventus||S=2026-12-20T00:45:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD*)",
+              "videoId": "16983242579563",
+              "iframeUrl": "https://ok.ru/videoembed/16983242579563",
+              "pickedFrom": "0-4"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://dlstreams.pk/stream/stream-871.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/seriea/2026-12-19/roma-juv"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch9.php"
+            }
+          ]
         }
       ]
     },
@@ -800,35 +870,181 @@
           "matchTitle": "Brentford vs Newcastle||S=2026-12-19T17:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD*)",
+              "videoId": "17135767461483",
+              "iframeUrl": "https://ok.ru/videoembed/17135767461483",
+              "pickedFrom": "4-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://dlstreams.pk/stream/stream-31.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-19/bre-new"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch1.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662184718",
           "matchTitle": "Bournemouth vs Coventry||S=2026-12-19T20:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd10.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch2.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662184719",
           "matchTitle": "Leeds vs Fulham||S=2026-12-19T20:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd11.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch1.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662184720",
           "matchTitle": "Man City vs Hull||S=2026-12-19T20:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD*)",
+              "videoId": "15273713933931",
+              "iframeUrl": "https://ok.ru/videoembed/15273713933931",
+              "pickedFrom": "4-1"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://dlstreams.pk/stream/stream-592.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-19/mci-hul"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch3.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662184721",
           "matchTitle": "Liverpool vs Tottenham||S=2026-12-19T22:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD*)",
+              "videoId": "15273722257003",
+              "iframeUrl": "https://ok.ru/videoembed/15273722257003",
+              "pickedFrom": "4-2"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://dlstreams.pk/stream/stream-38.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/pl/2026-12-19/liv-tot"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch4.php"
+            }
+          ]
         }
       ]
     },
@@ -895,28 +1111,139 @@
           "matchTitle": "Sevilla vs Racing Santander||S=2026-12-19T18:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch14.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662207658",
           "matchTitle": "Valencia vs Espanyol||S=2026-12-19T20:15:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch14.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662207659",
           "matchTitle": "Osasuna vs Villarreal||S=2026-12-19T22:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch14.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662207660",
           "matchTitle": "Barcelona vs Real Sociedad||S=2026-12-20T01:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD*)",
+              "videoId": "15255022345835",
+              "iframeUrl": "https://ok.ru/videoembed/15255022345835",
+              "pickedFrom": "3-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd1.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://dlstreams.pk/stream/stream-84.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 7 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/laliga/2026-12-19/bar-rso"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 8 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch6.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 9 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch14.php"
+            }
+          ]
         }
       ]
     },
@@ -931,35 +1258,90 @@
           "matchTitle": "Augsburg vs Paderborn||S=2026-12-19T19:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd4.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662286855",
           "matchTitle": "Leverkusen vs Frankfurt||S=2026-12-19T19:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br1.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662286856",
           "matchTitle": "Elversberg vs Hamburger SV||S=2026-12-19T19:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd8.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797662286857",
           "matchTitle": "Mainz vs Köln||S=2026-12-19T19:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/m05-koe"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/m05-koe_540p"
+            }
+          ]
         },
         {
           "matchId": "m-1797662286858",
           "matchTitle": "RB Leipzig vs Dortmund||S=2026-12-19T22:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://streamec.st/embed/ch1.php"
+            }
+          ]
         }
       ]
     },

@@ -804,28 +804,62 @@
           "matchTitle": "Torino vs Cagliari||S=2026-12-20T19:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv3.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797752077494",
           "matchTitle": "Venezia vs Monza||S=2026-12-20T19:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv2.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797752077495",
           "matchTitle": "Genoa vs Udinese||S=2026-12-20T22:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd8.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797752077496",
           "matchTitle": "Atalanta vs Napoli||S=2026-12-21T00:45:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv4.php"
+            }
+          ]
         }
       ]
     },
@@ -1187,21 +1221,54 @@
           "matchTitle": "Freiburg vs VfB Stuttgart||S=2026-12-20T19:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven3.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797752118972",
           "matchTitle": "Union Berlin vs Hoffenheim||S=2026-12-20T21:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven3.php"
+            }
+          ]
         },
         {
           "matchId": "m-1797752118973",
           "matchTitle": "Schalke 04 vs M'gladbach||S=2026-12-20T23:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "url",
+              "serverName": "Server 1 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd3.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven3.php"
+            }
+          ]
         }
       ]
     },

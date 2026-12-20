@@ -395,6 +395,11 @@
               "serverType": "url",
               "serverName": "Server 5 (HD)",
               "iframeUrl": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-willow"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 6 (HD)",
+              "iframeUrl": "https://dlstreams.pk/stream/stream-346.php"
             }
           ]
         },
@@ -453,6 +458,11 @@
               "serverType": "url",
               "serverName": "Server 4 (HD)",
               "iframeUrl": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-willow-2"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://dlstreams.pk/stream/stream-598.php"
             }
           ]
         },

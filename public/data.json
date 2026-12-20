@@ -390,6 +390,11 @@
               "serverType": "url",
               "serverName": "Server 3 (HD)",
               "iframeUrl": "https://strmfree.pk/embed/cricket/willow"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-willow"
             }
           ]
         },
@@ -443,6 +448,11 @@
               "serverType": "url",
               "serverName": "Server 3 (HD)",
               "iframeUrl": "https://thedaddy.li/stream/stream-598.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-willow-2"
             }
           ]
         },

@@ -1633,8 +1633,9 @@
             {
               "serverType": "okru",
               "serverName": "Server 1 (HD)",
-              "videoId": "",
-              "iframeUrl": ""
+              "videoId": "17135767461483",
+              "iframeUrl": "https://ok.ru/videoembed/17135767461483",
+              "pickedFrom": "4-0"
             },
             {
               "serverType": "url",

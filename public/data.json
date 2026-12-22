@@ -496,7 +496,15 @@
           "matchTitle": "Sydney Sixers vs Melbourne Renegades||S=2026-12-22T13:15:00+05:00||E=6h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "15254328122987",
+              "iframeUrl": "https://ok.ru/videoembed/15254328122987",
+              "pickedFrom": "1-2"
+            }
+          ]
         },
         {
           "matchId": "m-1797878866898",

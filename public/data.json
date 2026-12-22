@@ -53,7 +53,8 @@
     "ads_1": "https://pomf2.lain.la/f/s98nhz0o.png",
     "ads_2": "https://pomf2.lain.la/f/1t2vgf0u.png",
     "spain copa del ray": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrGBT8d2ncIHYKDTltVvUkGGZjNcD1iiPsgFtGR8cIjw&s=10",
-    "psg final": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPiMnw0qovU6soLM6q8KYf7wjjENbUr44sy7y6rqyXYg&s=10"
+    "psg final": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPiMnw0qovU6soLM6q8KYf7wjjENbUr44sy7y6rqyXYg&s=10",
+    "italy Super Cup": "https://icdn.football-italia.net/wp-content/uploads/2025/01/Supercoppa-Italiana-logo-Italian-Supercup.jpg"
   },
   "streams": [
     {
@@ -511,7 +512,15 @@
           "matchTitle": "India vs Sri Lanka, 1st T20I||S=2026-12-22T18:30:00+05:00||E=6h",
           "thumbnail": "",
           "isLive": true,
-          "servers": []
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "15254328122987",
+              "iframeUrl": "https://ok.ru/videoembed/15254328122987",
+              "pickedFrom": "1-2"
+            }
+          ]
         }
       ],
       "isLive": true
@@ -844,7 +853,7 @@
       "categoryId": "football-4",
       "categoryName": "England Premier League",
       "categoryThumbnail": "epl3",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797877911286",
@@ -944,7 +953,7 @@
       "categoryId": "football-6",
       "categoryName": "Spain Laliga",
       "categoryThumbnail": "laliag-2026 to 2027",
-      "isLive": true,
+      "isLive": false,
       "matches": [
         {
           "matchId": "m-1797878271252",
@@ -1606,6 +1615,21 @@
               "iframeUrl": "https://sportsonliinne.click/channels/bra/br1.php"
             }
           ]
+        }
+      ]
+    },
+    {
+      "categoryId": "football-13",
+      "categoryName": "Italy Super Cup Final",
+      "categoryThumbnail": "italy Super Cup",
+      "isLive": true,
+      "matches": [
+        {
+          "matchId": "m-1797943432749",
+          "matchTitle": "Inter vs Lazio||S=2026-12-23T01:00:00+05:00||E=5h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": []
         }
       ]
     }

@@ -519,11 +519,9 @@
           "isLive": true,
           "servers": [
             {
-              "serverType": "okru",
+              "serverType": "url",
               "serverName": "Server 1 (HD)",
-              "videoId": "15254328122987",
-              "iframeUrl": "https://ok.ru/videoembed/15254328122987",
-              "pickedFrom": "1-2"
+              "iframeUrl": "https://www.youtube.com/embed/sVEqGrEBdbo?si=oWESQBGaWWJUmARl"
             }
           ]
         },

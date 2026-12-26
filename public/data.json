@@ -962,18 +962,25 @@
           "isLive": true,
           "servers": [
             {
-              "serverType": "url",
+              "serverType": "okru",
               "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd1.php"
+              "videoId": "15254238731883",
+              "iframeUrl": "https://ok.ru/videoembed/15254238731883",
+              "pickedFrom": "0-0"
             },
             {
               "serverType": "url",
               "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven2.php"
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd1.php"
             },
             {
               "serverType": "url",
               "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
               "iframeUrl": "https://sportsonliinne.click/channels/bra/br2.php"
             }
           ]
@@ -985,13 +992,20 @@
           "isLive": true,
           "servers": [
             {
-              "serverType": "url",
+              "serverType": "okru",
               "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd5.php"
+              "videoId": "15254260751979",
+              "iframeUrl": "https://ok.ru/videoembed/15254260751979",
+              "pickedFrom": "0-1"
             },
             {
               "serverType": "url",
               "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd5.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
               "iframeUrl": "https://sportsonliinne.click/channels/bra/br6.php"
             }
           ]
@@ -1003,13 +1017,20 @@
           "isLive": true,
           "servers": [
             {
-              "serverType": "url",
+              "serverType": "okru",
               "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd11.php"
+              "videoId": "15254285524587",
+              "iframeUrl": "https://ok.ru/videoembed/15254285524587",
+              "pickedFrom": "0-2"
             },
             {
               "serverType": "url",
               "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd11.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
               "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven1.php"
             }
           ]

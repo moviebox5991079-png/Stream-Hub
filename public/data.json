@@ -891,22 +891,17 @@
             {
               "serverType": "url",
               "serverName": "Server 2 (HD)",
-              "iframeUrl": ""
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd1.php"
             },
             {
               "serverType": "url",
               "serverName": "Server 3 (HD)",
-              "iframeUrl": ""
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven1.php"
             },
             {
               "serverType": "url",
               "serverName": "Server 4 (HD)",
-              "iframeUrl": ""
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": ""
+              "iframeUrl": "https://streamer.st/embed/pl/2026-12-27/cov-che"
             }
           ]
         },

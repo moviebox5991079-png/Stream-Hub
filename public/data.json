@@ -514,22 +514,7 @@
         },
         {
           "matchId": "m-1798437911513",
-          "matchTitle": "Hobart Hurricanes vs Melbourne Stars||S=2026-12-29T13:15:00+05:00||E=6h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "15254308986475",
-              "iframeUrl": "https://ok.ru/videoembed/15254308986475",
-              "pickedFrom": "1-1"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1798437922116",
-          "matchTitle": "South Africa Women vs India Women, 2nd T20I||S=2026-12-29T21:00:00+05:00||E=6h",
+          "matchTitle": "Perth Scorchers vs Sydney Thunder||S=2026-12-30T13:15:00+05:00||E=6h",
           "thumbnail": "",
           "isLive": true,
           "servers": [

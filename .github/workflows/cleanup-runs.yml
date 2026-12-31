@@ -1,0 +1,33 @@
+name: Cleanup Old Workflow Runs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete completed workflow runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+
+          # Sirf completed runs ki IDs nikaalo (apne is workflow ko chhor kar)
+          ids=$(gh api --paginate "repos/${REPO}/actions/runs?status=completed&per_page=100" \
+            --jq '.workflow_runs[] | select(.name != "Cleanup Old Workflow Runs") | .id')
+
+          total_deleted=0
+
+          for id in $ids; do
+            gh api -X DELETE "repos/${REPO}/actions/runs/${id}" >/dev/null
+            echo "Deleted run $id"
+            total_deleted=$((total_deleted + 1))
+            sleep 0.2
+          done
+
+          echo "Done. Total deleted: $total_deleted"

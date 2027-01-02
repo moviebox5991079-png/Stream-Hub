@@ -775,24 +775,11 @@
       "categoryId": "football-3",
       "categoryName": "Italy-Serie A",
       "categoryThumbnail": "SerieA",
-      "isLive": false,
+      "isLive": true,
       "matches": [
         {
-          "matchId": "m-1797752077492",
-          "matchTitle": "Fiorentina vs Bologna||S=2026-12-20T16:30:00+05:00||E=3h",
-          "thumbnail": "",
-          "isLive": true,
-          "servers": [
-            {
-              "serverType": "url",
-              "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://play.aurasportsplayer.cfd/event/espn-401874836"
-            }
-          ]
-        },
-        {
-          "matchId": "m-1797752077493",
-          "matchTitle": "Torino vs Cagliari||S=2026-12-20T19:00:00+05:00||E=3h",
+          "matchId": "m-1798888825532",
+          "matchTitle": "Cagliari vs Genoa||S=2027-01-02T16:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
@@ -804,26 +791,31 @@
             {
               "serverType": "url",
               "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv3.php"
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv1.php"
             }
           ]
         },
         {
-          "matchId": "m-1797752077494",
-          "matchTitle": "Venezia vs Monza||S=2026-12-20T19:00:00+05:00||E=3h",
+          "matchId": "m-1798888825533",
+          "matchTitle": "Fiorentina vs Lazio||S=2027-01-02T19:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
             {
               "serverType": "url",
               "serverName": "Server 1 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv2.php"
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd7.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv1.php"
             }
           ]
         },
         {
-          "matchId": "m-1797752077495",
-          "matchTitle": "Genoa vs Udinese||S=2026-12-20T22:00:00+05:00||E=3h",
+          "matchId": "m-1798888825534",
+          "matchTitle": "Torino vs Venezia||S=2027-01-02T19:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
@@ -831,12 +823,22 @@
               "serverType": "url",
               "serverName": "Server 1 (HD)",
               "iframeUrl": "https://sportsonliinne.click/channels/hd/hd8.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv4.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/bra/br3.php"
             }
           ]
         },
         {
-          "matchId": "m-1797752077496",
-          "matchTitle": "Atalanta vs Napoli||S=2026-12-21T00:45:00+05:00||E=3h",
+          "matchId": "m-1798888825535",
+          "matchTitle": "Roma vs Frosinone||S=2027-01-02T22:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
           "servers": [
@@ -848,7 +850,42 @@
             {
               "serverType": "url",
               "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv4.php"
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv1.php"
+            }
+          ]
+        },
+        {
+          "matchId": "m-1798888825536",
+          "matchTitle": "Monza vs Milan||S=2027-01-03T00:45:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": [
+            {
+              "serverType": "okru",
+              "serverName": "Server 1 (HD)",
+              "videoId": "15254238731883",
+              "iframeUrl": "https://ok.ru/videoembed/15254238731883",
+              "pickedFrom": "0-0"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 2 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd5.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 3 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd8.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 4 (HD)",
+              "iframeUrl": "https://sportsonliinne.click/channels/pt/sporttv2.php"
+            },
+            {
+              "serverType": "url",
+              "serverName": "Server 5 (HD)",
+              "iframeUrl": "https://streamer.st/embed/seriea/2027-01-02/mon-mil"
             }
           ]
         }
@@ -861,44 +898,53 @@
       "isLive": true,
       "matches": [
         {
-          "matchId": "m-1798826990324",
-          "matchTitle": "Leeds vs Everton||S=2027-01-02T01:00:00+05:00||E=3h",
+          "matchId": "m-1798888759779",
+          "matchTitle": "Brighton vs Man United||S=2027-01-02T17:30:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "17135767461483",
-              "iframeUrl": "https://ok.ru/videoembed/17135767461483",
-              "pickedFrom": "4-0"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd1.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven1.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/bra/br2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://streamer.st/embed/pl/2027-01-01/lee-eve"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://asiria.is/timst-embed.php?url=https%3A%2F%2Fprodigyliquise.ddns.net%2Fkzd3hrqz-4314"
-            }
-          ]
+          "servers": []
+        },
+        {
+          "matchId": "m-1798888759780",
+          "matchTitle": "Arsenal vs Ipswich||S=2027-01-02T20:00:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": []
+        },
+        {
+          "matchId": "m-1798888759781",
+          "matchTitle": "Brentford vs Crystal Palace||S=2027-01-02T20:00:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": []
+        },
+        {
+          "matchId": "m-1798888759782",
+          "matchTitle": "Liverpool vs Coventry||S=2027-01-02T20:00:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": []
+        },
+        {
+          "matchId": "m-1798888759783",
+          "matchTitle": "Nottm Forest vs Fulham||S=2027-01-02T20:00:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": []
+        },
+        {
+          "matchId": "m-1798888759784",
+          "matchTitle": "Sunderland vs Hull||S=2027-01-02T20:00:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": []
+        },
+        {
+          "matchId": "m-1798888759785",
+          "matchTitle": "Bournemouth vs Aston Villa||S=2027-01-02T22:30:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": []
         }
       ]
     },
@@ -958,47 +1004,35 @@
       "categoryId": "football-6",
       "categoryName": "Spain Laliga",
       "categoryThumbnail": "laliag-2026 to 2027",
-      "isLive": false,
+      "isLive": true,
       "matches": [
         {
-          "matchId": "m-1797878271252",
-          "matchTitle": "Athletic Club vs Real Betis||S=2026-12-22T01:00:00+05:00||E=3h",
+          "matchId": "m-1798888783108",
+          "matchTitle": "Rayo Vallecano vs Atlético Madrid||S=2027-01-02T18:00:00+05:00||E=3h",
           "thumbnail": "",
           "isLive": true,
-          "servers": [
-            {
-              "serverType": "okru",
-              "serverName": "Server 1 (HD)",
-              "videoId": "15255208599147",
-              "iframeUrl": "https://ok.ru/videoembed/15255208599147",
-              "pickedFrom": "3-3"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 2 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 3 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/hd/hd6.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 4 (HD)",
-              "iframeUrl": "https://sportsonliinne.click/channels/pt/eleven2.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 5 (HD)",
-              "iframeUrl": "https://dlstreams.pk/stream/stream-771.php"
-            },
-            {
-              "serverType": "url",
-              "serverName": "Server 6 (HD)",
-              "iframeUrl": "https://streamer.st/embed/laliga/2026-12-21/ath-bet"
-            }
-          ]
+          "servers": []
+        },
+        {
+          "matchId": "m-1798888783109",
+          "matchTitle": "Levante vs Valencia||S=2027-01-02T20:15:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": []
+        },
+        {
+          "matchId": "m-1798888783110",
+          "matchTitle": "Real Sociedad vs Osasuna||S=2027-01-02T22:30:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": []
+        },
+        {
+          "matchId": "m-1798888783111",
+          "matchTitle": "Espanyol vs Barcelona||S=2027-01-03T01:00:00+05:00||E=3h",
+          "thumbnail": "",
+          "isLive": true,
+          "servers": []
         }
       ]
     },
